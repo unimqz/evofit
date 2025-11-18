@@ -1,0 +1,1 @@
+nohup python -u test_all.py --batch_size 150 --DMS_reference_file_path reference_files/DMS_substitutions.csv --Sin_folder output_score/embedding/sin --MSA_folder output_score/embedding --output_folder output_score/baselines/SinMSA --checkpoint_sinmsa EvoGenFit_SinMSA_all_normalize_4rank6MSE_spr_606_607.pth >test_all_6_19.log 2>&1 &
